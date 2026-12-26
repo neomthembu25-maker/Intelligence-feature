@@ -245,7 +245,7 @@ for human reviewers.
 
     python -m streamlit run app.py
 
-Open http://localhost:8501 in your browser.
+Open http://localhost:8503/ in your browser.
 
 If the saved model is unavailable, download the UCI
 dataset, place SMSSpamCollection in the data folder
